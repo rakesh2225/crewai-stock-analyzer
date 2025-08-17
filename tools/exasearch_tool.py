@@ -1,5 +1,5 @@
 # tools/exasearch_tool.py
-from crewai_tools import BaseTool
+from crewai.tools import BaseTool
 import requests
 import json
 from typing import Type, Dict, Any

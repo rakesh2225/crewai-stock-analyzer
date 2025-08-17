@@ -1,5 +1,5 @@
 # tools/yfinance_tool.py
-from crewai_tools import BaseTool
+from crewai.tools import BaseTool
 import yfinance as yf
 import pandas as pd
 import numpy as np

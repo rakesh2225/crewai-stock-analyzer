@@ -119,8 +119,7 @@ class AnalysisTasks:
             Be specific about what could go wrong and the likelihood of occurrence.
             """,
             agent=agent,
-            expected_output="Structured risk assessment with clear risk categorization, quantification, and mitigation recommendations",
-            context=[self.data_collection_task, self.market_research_task]
+            expected_output="Structured risk assessment with clear risk categorization, quantification, and mitigation recommendations"
         )
     
     def growth_analysis_task(self, agent):
@@ -173,8 +172,7 @@ class AnalysisTasks:
             Focus on sustainable, long-term growth rather than short-term volatility.
             """,
             agent=agent,
-            expected_output="Comprehensive growth analysis with scenario modeling, catalyst identification, and competitive advantage assessment",
-            context=[self.data_collection_task, self.market_research_task]
+            expected_output="Comprehensive growth analysis with scenario modeling, catalyst identification, and competitive advantage assessment"
         )
     
     def final_recommendation_task(self, agent):
@@ -256,6 +254,5 @@ class AnalysisTasks:
             • Ensure actionability for different investor types
             """,
             agent=agent,
-            expected_output="Final investment recommendation in specified format with clear BUY/HOLD/SELL decision, rationale, and risk assessment",
-            context=[self.data_collection_task, self.market_research_task, self.risk_assessment_task, self.growth_analysis_task]
+            expected_output="Final investment recommendation in specified format with clear BUY/HOLD/SELL decision, rationale, and risk assessment"
         )

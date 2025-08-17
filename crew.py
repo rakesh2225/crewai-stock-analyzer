@@ -42,7 +42,7 @@ class StockAnalysisCrew:
         return Crew(
             agents=list(self.agents.values()),
             tasks=list(self.tasks.values()),
-            verbose=2,  # Show detailed progress
+            verbose=True,  # Show detailed progress
             process=Process.sequential,
             memory=True,  # Enable memory for better collaboration
             embedder={
