@@ -1,0 +1,389 @@
+# =========================================
+# AI STOCK ANALYZER - GITIGNORE FILE
+# =========================================
+
+# ===========================================
+# SECURITY - API KEYS AND SECRETS (CRITICAL)
+# ===========================================
+
+# Environment variables with API keys
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Any file containing API keys or secrets
+*secret*
+*key*
+*token*
+config/secrets.py
+secrets/
+
+# ===========================================
+# PYTHON SPECIFIC
+# ===========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+#   According to pypa/pipenv#598, it is recommended to include Pipfile.lock in version control.
+#   However, in case of collaboration, if having platform-specific dependencies or dependencies
+#   having no cross-platform support, pipenv may install dependencies that don't work, or not
+#   install all needed dependencies.
+#Pipfile.lock
+
+# PEP 582; used by e.g. github.com/David-OConnor/pyflow
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+crewai-env/
+stock-env/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# ===========================================
+# STREAMLIT SPECIFIC
+# ===========================================
+
+# Streamlit cache
+.streamlit/
+
+# But keep config files (remove secrets.toml from above if you want to track it)
+!.streamlit/config.toml
+
+# ===========================================
+# DATA AND ANALYSIS FILES
+# ===========================================
+
+# Downloaded data files
+data/
+downloads/
+cache/
+temp/
+
+# Analysis results and reports
+results/
+reports/
+output/
+exports/
+
+# Large data files
+*.csv
+*.xlsx
+*.json
+*.pickle
+*.pkl
+
+# But keep small example files if needed
+!example_data.csv
+!sample_*.csv
+
+# ===========================================
+# DEVELOPMENT AND IDE
+# ===========================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ===========================================
+# OPERATING SYSTEM
+# ===========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ===========================================
+# LOGS AND TEMPORARY FILES
+# ===========================================
+
+# Log files
+*.log
+logs/
+log/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.swp
+*.swo
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===========================================
+# FINANCE AND ANALYSIS SPECIFIC
+# ===========================================
+
+# Financial data that might be sensitive
+portfolios/
+positions/
+trades/
+market_data/
+
+# API response caches
+api_cache/
+yahoo_cache/
+openai_cache/
+
+# Generated analysis reports (if you want to keep them, remove these lines)
+analysis_*.txt
+analysis_*.pdf
+analysis_*.html
+stock_reports/
+
+# ===========================================
+# DEPLOYMENT AND CLOUD
+# ===========================================
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Heroku
+Procfile
+runtime.txt
+app.json
+
+# AWS
+.aws/
+.boto
+
+# Google Cloud
+.gcloud/
+service-account-key.json
+
+# Azure
+.azure/
+
+# ===========================================
+# NODE.JS (if you add any frontend components)
+# ===========================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# ===========================================
+# CUSTOM PROJECT EXCLUSIONS
+# ===========================================
+
+# Add any project-specific files to ignore here
+# Example:
+# my_custom_config.py
+# test_data/
+# experimental/
+
+# ===========================================
+# KEEP THESE IMPORTANT FILES
+# ===========================================
+
+# These files should NOT be ignored (remove ! to ignore them)
+!README.md
+!requirements.txt
+!streamlit_app.py
+!.env.example
+!.gitignore
+!setup.py
+!LICENSE
